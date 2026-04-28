@@ -1,0 +1,167 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║         ISL KNOWLEDGE DATABASE - QUICK START GUIDE                         ║
+║         Indian Sign Language Learning Application                          ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📋 REQUIREMENTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Java 21 or higher
+✓ JavaFX SDK 21
+✓ MySQL 8.0 (running service)
+✓ MySQL Connector JAR (included in lib/)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🚀 QUICK START (One Command!)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Simply double-click → RUN.bat
+
+This will:
+  1. ✓ Check MySQL service
+  2. ✓ Create database and tables
+  3. ✓ Insert 100+ sample sign data (with categories, descriptions, media)
+  4. ✓ Create default users
+  5. ✓ Compile the Java application
+  6. ✓ Launch the application
+
+⏱️  Takes ~30 seconds (first time)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+👤 DEFAULT LOGIN CREDENTIALS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Account 1 (Admin):
+  Username: admin
+  Password: admin123
+
+Account 2 (Regular User):
+  Username: user
+  Password: user123
+
+Account 3 (Contributor):
+  Username: contributor
+  Password: contrib123
+
+Or use Guest mode (no credentials needed)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📁 PROJECT STRUCTURE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ISL_NoMaven/
+├── RUN.bat                      ⭐ Run this to start everything
+├── SETUP_ONLY.bat               (Database setup without launching app)
+├── CLEANUP.bat                  (Remove unnecessary files)
+├── CREATE_DATABASE.sql          (Database schema)
+├── INSERT_REAL_DATA.sql         (100+ signs with categories & media links)
+├── README.md                    (Full documentation)
+│
+├── src/                         (Source code)
+│   └── com/isl/
+│       ├── MainApp.java         (Application entry point)
+│       ├── db/                  (Database layer)
+│       │   ├── DBConnection.java
+│       │   └── SignDAO.java
+│       ├── model/               (Data models)
+│       │   ├── Sign.java
+│       │   └── SearchResult.java
+│       └── ui/                  (User interface)
+│           ├── LoginScreen.java      (🎨 Dark theme)
+│           ├── DashboardScreen.java  (🎨 Light theme)
+│           ├── AnalyticsScreen.java
+│           └── ContributorScreen.java
+│
+├── lib/                         (External libraries)
+│   └── mysql-connector.jar
+│
+└── out/                         (Compiled classes - auto-generated)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎨 UI FEATURES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Login Screen:
+  ✓ Dark theme with blue/green colors (Professional)
+  ✓ No red/pink colors
+  ✓ High contrast text (white on dark)
+  ✓ Optimized resolution (1200x800)
+  ✓ Admin login or Guest access
+
+Dashboard Screen:
+  ✓ Light theme (Clean and readable)
+  ✓ Search functionality
+  ✓ Sign categories and details
+  ✓ Media links (videos & images)
+  ✓ User statistics
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 DATABASE CONTENTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Categories (10):
+  • Greetings      (Hello, Thank You, Sorry, etc.)
+  • Numbers        (0-10 with descriptions)
+  • Emotions       (Happy, Sad, Angry, etc.)
+  • Daily Activities (Sleep, Eat, Work, etc.)
+  • Food & Drink   (Rice, Bread, Water, etc.)
+  • Family         (Mother, Father, Brother, etc.)
+  • Colors         (Red, Blue, Yellow, etc.)
+  • Body Parts     (Head, Face, Eye, etc.)
+  • Basic Verbs    (Walk, Run, Jump, etc.)
+  • Time           (Days, Seasons, etc.)
+
+Total Signs: 100+
+Each sign includes:
+  • Description of how to perform the sign
+  • Category
+  • Difficulty level
+  • Video links (YouTube)
+  • Image links (Wikimedia Commons)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+❓ TROUBLESHOOTING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Problem: MySQL service not found
+Solution: Install MySQL 8.0 from https://dev.mysql.com/downloads/mysql/
+
+Problem: Database connection failed
+Solution: Run SETUP_ONLY.bat to manually set up the database
+
+Problem: "Showing 0 results"
+Solution: Ensure INSERT_REAL_DATA.sql was executed (check in RUN.bat output)
+
+Problem: JavaFX not found
+Solution: Update JavaFX path in RUN.bat if installed in different location
+
+Problem: MySQL password error
+Solution: Update password in RUN.bat, SETUP_ONLY.bat, and DBConnection.java
+         (Default is: Honey#2466)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧹 CLEANUP UNNECESSARY FILES (OPTIONAL)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+To remove outdated files, double-click → CLEANUP.bat
+
+This removes:
+  ✗ MISSING_DATABASE_QUERIES.sql  (outdated)
+  ✗ QUERIES_README.txt            (documentation)
+  ✗ START.bat                     (old script)
+  ✗ out/                          (auto-generated)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 NEXT STEPS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Double-click RUN.bat
+2. Wait for MySQL check and database setup
+3. Application will launch automatically
+4. Login with admin/admin123 or use Guest mode
+5. Search for signs, browse categories, view media
+
+Enjoy exploring Indian Sign Language! 🎓
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
